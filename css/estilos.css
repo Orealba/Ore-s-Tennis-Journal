@@ -1,15 +1,17 @@
-body{
-    background-color: #ecdfd7;
+body {
+  background-color: #ecdfd7;
+}
+.miHeader {
+  background-color: rgb(169 188 46);
 }
 
-.miNavbar{
-    background-color: rgb(169 188 46);
-
+.miNavbar {
+  background-color: rgb(169 188 46);
 }
-li:hover{
-    background-color: #ecdfd7;;
+li:hover {
+  background-color: #ecdfd7;
 }
 
-.misPost{
-    display: flex;
+.misPost {
+  display: flex;
 }

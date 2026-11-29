@@ -1,189 +1,216 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      href="./assets/img/redlogo.jpeg"
+      type="image/jpeg" />
+    <title>Ore's Tennis Journal</title>
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" href="./assets/img/redlogo.jpeg" type="imagen/jpeg">
-  <title>Ore's Tennis Journal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
 
-  <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.css"
+      rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="../css/estilos.css" />
+  </head>
 
-
-  <link href="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.css" rel="stylesheet" />
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <link rel="stylesheet" href="../css/estilos.css">
-</head>
-
-<body>
-  <header>
-   <div class="w-full h-64 md:h-96 bg-[#9dc133] flex justify-center items-center overflow-hidden">
-    <img src="../assets/img/portada.webp" alt="Banner Ore's Tennis Journal" class="h-full object-contain">
-</div>
-
-    <nav class="miNavbar p-4">
-      <ul class="flex flex-wrap justify-center gap-6">
-        <li>
-          <a href="index.html" class="px-3 py-2 rounded   transition">INICIO</a>
-        </li>
-        <li>
-          <a href="./quienSoy.html" class="px-3 py-2 rounded  hover:text-stone-900 transition">¿QUIÉN SOY?</a>
-        </li>
-        <li>
-          <a href="torneos.html" class="px-3 py-2 rounded  hover:text-stone-900 transition">TORNEOS</a>
-        </li>
-        <li>
-          <a href="miDiario.html" class="px-3 py-2 rounded  hover:text-stone-900 transition">MI DIARIO</a>
-        </li>
-        <li>
-          <a href="contacto.html" class="px-3 py-2 rounded  hover:text-stone-900 transition">CONTACTO</a>
-        </li>
-
-      </ul>
-    </nav>
-  </header>
-  <main>
-
-  
-  <section class="text-center py-8 px-4">
-    <h1 class="text-3xl md:text-4xl font-bold text-stone-900">
-      Ore's Tennis Journal
-    </h1>
-    <h2 class="text-xl md:text-2xl font-medium text-lime-700 mt-2">
-      Jugadora, fan y viajera: vivamos el tenis juntos
-    </h2>
-    <p class="text-stone-700 max-w-2xl mx-auto mt-4">
-     Soy Ore Soriano, periodista y apasionada por la raqueta, y este es mi diario de pista. Ore's Tennis Journal nació como un espacio cercano y sin filtros para documentar mi camino dentro de la cancha: desde los entrenamientos semanales y el aprendizaje constante como jugadora, hasta las pruebas de equipamiento, los detalles técnicos y todo lo que implica disfrutar y mejorar golpe a golpe.
-
-Más allá de la línea de fondo, aquí también vivimos el circuito profesional desde adentro. En este rincón les comparto mis crónicas viajando a grandes torneos como el Barcelona Open o el Mutua Madrid Open, el repaso semanal de los rankings ATP y WTA y las historias más curiosas del tenis mundial. Exploren cada sección para conocer mi historia, revivir mis viajes por las gradas y acompañarme en esta aventura dentro y fuera de la pista.
-    </p>
-    <div class="max-w-xl mx-auto mt-8">
-
-
-      <div class="flex overflow-x-auto snap-x snap-mandatory scroll-smooth rounded-lg shadow-md">
-        <img id="foto1" src="../assets/img/fotoportadilla.JPG" alt="Entrenamiento en pista"
-          class="w-full h-72 object-cover snap-center shrink-0">
-        <img id="foto2" src="../assets/img/carrusel.JPG" alt="Golpe de derecha"
-          class="w-full h-72 object-cover snap-center shrink-0">
-        <img id="foto3" src="../assets/img/carrusel2.JPG" alt="Club de tenis"
-          class="w-full h-72 object-cover snap-center shrink-0">
+  <body>
+    <header class="miHeader">
+      <div
+        class="w-full h-64 md:h-96 flex justify-center items-center overflow-hidden">
+        <img
+          src="../assets/img/portada.webp"
+          alt="Banner Ore's Tennis Journal"
+          class="h-full object-contain" />
       </div>
 
+      <nav class="miNavbar p-4">
+        <ul class="flex flex-wrap justify-center gap-6">
+          <li>
+            <a
+              href="index.html"
+              class="px-3 py-2 rounded transition"
+              >INICIO</a
+            >
+          </li>
+          <li>
+            <a
+              href="./quienSoy.html"
+              class="px-3 py-2 rounded hover:text-stone-900 transition"
+              >¿QUIÉN SOY?</a
+            >
+          </li>
+          <li>
+            <a
+              href="torneos.html"
+              class="px-3 py-2 rounded hover:text-stone-900 transition"
+              >TORNEOS</a
+            >
+          </li>
+          <li>
+            <a
+              href="miDiario.html"
+              class="px-3 py-2 rounded hover:text-stone-900 transition"
+              >MI DIARIO</a
+            >
+          </li>
+          <li>
+            <a
+              href="contacto.html"
+              class="px-3 py-2 rounded hover:text-stone-900 transition"
+              >CONTACTO</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="text-center py-8 px-4">
+        <h1 class="text-3xl md:text-4xl font-bold text-stone-900">
+          Ore's Tennis Journal
+        </h1>
+        <h2 class="text-xl md:text-2xl font-medium text-lime-700 mt-2">
+          Jugadora, fan y viajera: vivamos el tenis juntos
+        </h2>
+        <p class="text-stone-700 max-w-2xl mx-auto mt-4">
+          Soy Ore Soriano: periodista, jugadora en evolución y viajera
+          incansable del circuito. De las pistas duras de Barcelona a la tierra
+          batida cubierta de A Coruña, la vida puede cambiar de la noche a la
+          mañana, pero mi pasión por la raqueta sigue intacta. Bienvenidos a
+          Ore's Tennis Journal, mi diario sin filtros con entrenamientos,
+          análisis semanal de la ATP y la WTA, y crónicas desde las gradas de
+          los grandes torneos —donde, por alguna razón, siempre me acaba pasando
+          algo curioso—. ¡Acompañadme dentro y fuera de la pista!
+        </p>
+        <!-- carrusel-->
+        <div class="max-w-2xl mx-auto mt-8">
+          <div
+            class="flex overflow-x-auto snap-x snap-mandatory scroll-smooth rounded-lg shadow-md">
+            <img
+              id="foto1"
+              src="../assets/img/fotoportadilla.JPG"
+              alt="Entrenamiento en pista"
+              class="w-full h-72 object-cover snap-center shrink-0" />
+            <img
+              id="foto2"
+              src="../assets/img/carrusel.JPG"
+              alt="Golpe de derecha"
+              class="w-full h-72 object-cover snap-center shrink-0" />
+            <img
+              id="foto3"
+              src="../assets/img/carrusel2.JPG"
+              alt="Club de tenis"
+              class="w-full h-72 object-cover snap-center shrink-0" />
+          </div>
+        </div>
 
-
-    </div>
-
-    <div class="mt-6 flex justify-center">
-      <a href="#"
-        class="bg-stone-900 text-white font-semibold px-6 py-3 rounded-lg hover:bg-lime-500 hover:text-stone-900 transition">
-        Descubre mi historia
-      </a>
-    </div>
-
-    <!-- cards-->
-    <div class= "max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6 px-4 pt-5">
-
-<div class="bg-neutral-primary-soft block max-w-sm border border-default rounded-base shadow-xs">
-        <a href="#">
-          <img class="rounded-t-base" src="../assets/img/card2.jpg" alt="" />
-        </a>
-        <div class="p-6 text-center">
-          
-          <a href="#">
-            <h5 class="mt-3 mb-6 text-2xl font-semibold tracking-tight text-heading"> MI HISTORIA</h5>
-          </a>
-          <a href="#"
-            class="inline-flex items-center text-white bg-brand box-border border border-transparent hover:bg-brand-strong focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">
-            Read more
-            <svg class="w-4 h-4 ms-1.5 rtl:rotate-180 -me-0.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
-              width="24" height="24" fill="none" viewBox="0 0 24 24">
-              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                d="M19 12H5m14 0-4 4m4-4-4-4" />
-            </svg>
+        <div class="mt-6 flex justify-center">
+          <a
+            href="quienSoy.html"
+            class="bg-stone-900 text-white font-semibold px-6 py-3 rounded-lg hover:bg-lime-500 hover:text-stone-900 transition">
+            Descubre mi historia
           </a>
         </div>
 
-        
-      </div>
-
-      
-      <div class="bg-neutral-primary-soft block max-w-sm border border-default rounded-base shadow-xs">
-        <a href="#">
-          <img class="rounded-t-base" src="../assets/img/card1.HEIC" alt="" />
-        </a>
-        <div class="p-6 text-center">
-          
-          <a href="#">
-            <h5 class="mt-3 mb-6 text-2xl font-semibold tracking-tight text-heading">TORNEOS Y VIAJES</h5>
-          </a>
-          <a href="#"
-            class="inline-flex items-center text-black bg-brand box-border border border-transparent hover:bg-brand-strong focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">
-            Read more
-            <svg class="w-4 h-4 ms-1.5 rtl:rotate-180 -me-0.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
-              width="24" height="24" fill="none" viewBox="0 0 24 24">
-              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                d="M19 12H5m14 0-4 4m4-4-4-4" />
-            </svg>
-          </a>
-        </div>
-
-        
-      </div>
-      <div class="bg-neutral-primary-soft block max-w-sm border border-default rounded-base shadow-xs">
-        <a href="#">
-          <img class="rounded-t-base" src="../assets/img/card3.jpg" alt="" />
-        </a>
-        <div class="p-6 text-center">
-         
-          <a href="#">
-            <h5 class="mt-3 mb-6 text-2xl font-semibold tracking-tight text-heading">MI DIARIO</h5>
-          </a>
-          <a href="#"
-            class="inline-flex items-center text-white bg-brand box-border border border-transparent hover:bg-brand-strong focus:ring-4 focus:ring-brand-medium shadow-xs font-medium leading-5 rounded-base text-sm px-4 py-2.5 focus:outline-none">
-            Read more
-            <svg class="w-4 h-4 ms-1.5 rtl:rotate-180 -me-0.5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
-              width="24" height="24" fill="none" viewBox="0 0 24 24">
-              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                d="M19 12H5m14 0-4 4m4-4-4-4" />
-            </svg>
-          </a>
-        </div>
-
-        
-      </div>
-      
-    </div>
-    
-
-
-
-
-
-  </section>
-  </main>
-  <footer class="bg-neutral-primary-soft rounded-base shadow-xs border border-default m-4 ">
-            <div class="w-full max-w-screen-xl mx-auto p-4 md:py-8">
-                <div class="sm:flex sm:items-center sm:justify-between ">
-
-                    <ul class="flex flex-wrap items-center mb-6 text-sm font-medium text-body sm:mb-0">
-                        <li>
-                            <a href="#" class="hover:underline me-4 md:me-6">Inicio</a>
-                        </li>
-                        <li>
-                            <a href="#" class="hover:underline me-4 md:me-6">Instagram</a>
-                        </li>
-                       
-
-                    </ul>
-                </div>
-                <hr class="my-6 border-default sm:mx-auto lg:my-8" />
-                <span class="block text-sm text-body sm:text-center">© 2026 Ore's Tennis Journal</a>. Creación original
-                    por Orealba Soriano, todos los derechos reservados.</span>
+        <!-- cards-->
+        <div
+          class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6 px-4 pt-5">
+          <div
+            class="bg-neutral-primary-soft block max-w-sm border border-default rounded-base shadow-xs hover:scale-105">
+            <a href="quienSoy.html">
+              <img
+                class="rounded-t-base"
+                src="../assets/img/card2.jpg"
+                alt="" />
+            </a>
+            <div class="p-6 text-center">
+              <a href="quienSoy.html">
+                <h5
+                  class="mt-3 mb-6 text-2xl font-semibold tracking-tight text-heading">
+                  MI HISTORIA
+                </h5>
+              </a>
             </div>
-        </footer>
-  
-  <!-- Flowbite para usar más cosas de Tailwind -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.js"></script>
-</body>
+          </div>
 
+          <div
+            class="bg-neutral-primary-soft block max-w-sm border border-default rounded-base shadow-xs hover:scale-105">
+            <a href="torneos.html">
+              <img
+                class="rounded-t-base"
+                src="../assets/img/card1.jpg"
+                alt="" />
+            </a>
+            <div class="p-6 text-center">
+              <a href="torneos.html">
+                <h5
+                  class="mt-3 mb-6 text-2xl font-semibold tracking-tight text-heading">
+                  TORNEOS Y VIAJES
+                </h5>
+              </a>
+            </div>
+          </div>
+          <div
+            class="bg-neutral-primary-soft block max-w-sm border border-default rounded-base shadow-xs hover:scale-105">
+            <a href="miDiario.html">
+              <img
+                class="rounded-t-base"
+                src="../assets/img/card3.jpg"
+                alt="" />
+            </a>
+            <div class="p-6 text-center">
+              <a href="miDiario.html">
+                <h5
+                  class="mt-3 mb-6 text-2xl font-semibold tracking-tight text-heading">
+                  MI DIARIO
+                </h5>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer
+      class="bg-neutral-primary-soft rounded-base shadow-xs border border-default m-4">
+      <div class="w-full max-w-screen-xl mx-auto p-4 md:py-8">
+        <div class="sm:flex sm:items-center sm:justify-between">
+          <ul
+            class="flex flex-wrap items-center mb-6 text-sm font-medium text-body sm:mb-0">
+            <li>
+              <a
+                href="index.html"
+                class="hover:underline me-4 md:me-6"
+                >Inicio</a
+              >
+            </li>
+            <li>
+              <a
+                target="_blank"
+                rel="noopener noreferrer"
+                href="https://www.instagram.com/ores.tennisjournal/"
+                class="hover:underline me-4 md:me-6"
+                >Instagram</a
+              >
+            </li>
+          </ul>
+        </div>
+        <hr class="my-6 border-default sm:mx-auto lg:my-8" />
+        <span class="block text-sm text-body sm:text-center"
+          >© 2026 Ore's Tennis Journal. Creación original por Orealba Soriano,
+          todos los derechos reservados.</span
+        >
+      </div>
+    </footer>
+
+    <!-- Flowbite para usar más cosas de Tailwind -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.js"></script>
+  </body>
 </html>
